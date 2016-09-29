@@ -16,7 +16,8 @@ Basic Card
 
 ![Card](https://cloud.githubusercontent.com/assets/3074765/18899558/d5e4ce34-8507-11e6-8bc1-1937b47d5f1c.png)
 
-The basic way to use a card is to define a few properties (`header`, `footer`, `sub_header`):
+The card can take a few properties (`header`, `footer`, `sub_header`, as well as anything defined above):
+
 ```erb
 <%= render 'dashboard/cards/card', header: "My Header", sub_header: 'My Sub Header", footer: "My Footer" do %>
   <!-- Some HTML/ERB Content -->
@@ -42,7 +43,9 @@ Number Card
 
 ![Number Card](https://cloud.githubusercontent.com/assets/3074765/18937085/fb9320be-85ba-11e6-8dbc-77cd18acb443.png)
 
-The basic way to use a card is to define a few properties (`header`, `footer`, `sub_header`):
+The number card can take a few properties (`header`, `sub_header`, as well as the classes defined above).
+The primary way to put information in this card is through the `number` property.
+
 ```erb
 <%= render 'dashboard/cards/number', header: "My Header", sub_header: 'My Sub Header", number: "My Count" %>
 ```
